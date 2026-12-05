@@ -1,0 +1,842 @@
+/* ==========================================================
+   LOMBOK AKRILIK - STYLE
+   Daftar isi:
+   1. Variabel warna      6. Hero & slider      11. Kontak & CTA
+   2. Reset & dasar       7. Fitur              12. Footer
+   3. Tombol              8. Produk & kartu     13. Halaman produk
+   4. Topbar & header     9. Kategori           14. Halaman detail
+   5. Bar kategori       10. Tentang kami       15. Responsif
+   ========================================================== */
+
+/* 1. VARIABEL WARNA (ubah di sini untuk ganti tema) */
+:root {
+  --red: #c8201e;
+  --red-dark: #8f1412;
+  --red-soft: #ffd3d1;
+  --ink: #1b1b1b;
+  --muted: #6b6b6b;
+  --soft: #f7f2f1;
+  --line: #e8dedc;
+  --whatsapp: #25d366;
+}
+
+/* 2. RESET & DASAR */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+}
+
+section {
+  padding: 54px 0;
+}
+
+.tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  color: var(--red);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.section-head h2 {
+  font-size: clamp(26px, 4vw, 40px);
+  line-height: 1.1;
+}
+
+/* 3. TOMBOL */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--red);
+  border: 2px solid var(--red);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: var(--red-dark);
+  border-color: var(--red-dark);
+  transform: translateY(-2px);
+}
+
+.btn--small {
+  padding: 9px 18px;
+  font-size: 14px;
+}
+
+.btn--outline {
+  color: var(--red);
+  background: transparent;
+}
+
+.btn--outline:hover {
+  color: #fff;
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.btn--white {
+  color: var(--red);
+  background: #fff;
+  border-color: #fff;
+}
+
+.btn--white:hover {
+  color: var(--red);
+  background: #ffe9e8;
+  border-color: #ffe9e8;
+}
+
+.btn--wa {
+  color: #04210f;
+  background: var(--whatsapp);
+  border-color: var(--whatsapp);
+}
+
+.btn--wa:hover {
+  background: #1fb958;
+  border-color: #1fb958;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 60;
+  padding: 14px 20px;
+  font-weight: 800;
+  color: #04210f;
+  background: var(--whatsapp);
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* 4. TOPBAR & HEADER */
+.topbar {
+  padding: 7px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  color: #fff;
+  background: var(--red-dark);
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.header__bar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 10px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.brand img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+}
+
+.search {
+  display: flex;
+  flex: 1;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.search input {
+  flex: 1;
+  padding: 11px 18px;
+  font-size: 15px;
+  border: 2px solid var(--line);
+  border-right: 0;
+  border-radius: 999px 0 0 999px;
+  outline: 0;
+}
+
+.search input:focus {
+  border-color: var(--red);
+}
+
+.search button {
+  padding: 0 20px;
+  font-size: 18px;
+  color: #fff;
+  background: var(--red);
+  border: 0;
+  border-radius: 0 999px 999px 0;
+  cursor: pointer;
+}
+
+/* 5. BAR KATEGORI */
+.catbar {
+  background: var(--red);
+}
+
+.catbar__nav {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.catbar__nav a {
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.catbar__nav a:hover,
+.catbar__nav .catbar__all {
+  background: var(--red-dark);
+}
+
+/* 6. HERO & SLIDER */
+.hero {
+  color: #fff;
+  background: linear-gradient(135deg, var(--red), var(--red-dark));
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.hero .eyebrow {
+  color: var(--red-soft);
+}
+
+.hero h1 {
+  margin: 14px 0 16px;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.04;
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--red-soft);
+}
+
+.hero p {
+  max-width: 500px;
+  margin-bottom: 26px;
+  color: #ffe9e8;
+}
+
+.hero .btn--outline {
+  color: #fff;
+  border-color: #fff;
+}
+
+.hero .btn--outline:hover {
+  color: var(--red);
+  background: #fff;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.slider {
+  position: relative;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.8s;
+}
+
+.slide.is-active {
+  opacity: 1;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 7. FITUR */
+.features {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: -30px;
+}
+
+.features div {
+  padding: 18px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--red);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+}
+
+.features b {
+  display: block;
+}
+
+.features span {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* 8. PRODUK & KARTU */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.controls button {
+  width: 42px;
+  height: 42px;
+  font-size: 18px;
+  color: var(--red);
+  background: #fff;
+  border: 2px solid var(--red);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  color: #fff;
+  background: var(--red);
+}
+
+#counter {
+  color: var(--muted);
+}
+
+#counter b {
+  color: var(--ink);
+}
+
+.track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 54px) / 4);
+  gap: 18px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.track .card {
+  scroll-snap-align: start;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  transition: 0.25s;
+}
+
+.card:hover {
+  border-color: var(--red);
+  box-shadow: 0 14px 30px rgba(200, 32, 30, 0.18);
+  transform: translateY(-5px);
+}
+
+.card__thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--soft);
+}
+
+.card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.card:hover .card__thumb img {
+  transform: scale(1.07);
+}
+
+.card__go {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  font-weight: 700;
+  color: var(--red);
+  background: #fff;
+  border-radius: 50%;
+}
+
+.card__info {
+  padding: 14px 16px 18px;
+}
+
+.card__info h3 {
+  margin-top: 4px;
+  font-size: 17px;
+}
+
+.card__info h3 a:hover {
+  color: var(--red);
+}
+
+/* 9. KATEGORI */
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.cat-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 22px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  transition: 0.2s;
+}
+
+.cat-card:hover {
+  color: #fff;
+  background: var(--red);
+}
+
+.cat-card span,
+.cat-card em {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.cat-card:hover span,
+.cat-card:hover em {
+  color: var(--red-soft);
+}
+
+.cat-card strong {
+  font-size: 18px;
+}
+
+.cat-card i {
+  position: absolute;
+  top: 20px;
+  right: 18px;
+  font-size: 20px;
+  font-style: normal;
+}
+
+/* 10. TENTANG KAMI */
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.about img {
+  border: 4px solid var(--red);
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+}
+
+.about h2 {
+  margin: 8px 0 12px;
+  font-size: clamp(26px, 4vw, 38px);
+}
+
+.about p {
+  margin-bottom: 14px;
+  color: var(--muted);
+}
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.services span {
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+/* 11. KONTAK & CTA */
+.cta-box {
+  padding: 54px 30px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, var(--red), var(--red-dark));
+  border-radius: 22px;
+}
+
+.cta-box .eyebrow {
+  color: var(--red-soft);
+}
+
+.cta-box h2 {
+  margin: 10px 0;
+  font-size: clamp(26px, 4vw, 40px);
+}
+
+.cta-box p {
+  max-width: 560px;
+  margin: 0 auto 22px;
+  color: #ffe9e8;
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.contact a {
+  display: block;
+  padding: 18px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--red);
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.contact a:hover {
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact small {
+  display: block;
+  color: var(--muted);
+}
+
+/* 12. FOOTER */
+.site-footer {
+  margin-top: 20px;
+  padding: 44px 0 22px;
+  color: #ddd;
+  background: #1a0a0a;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 30px;
+}
+
+.footer__logo {
+  width: 72px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.site-footer h4 {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.site-footer li,
+.site-footer p {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+.site-footer li a:hover {
+  color: #fff;
+}
+
+.link-accent {
+  color: #ff8d8a;
+}
+
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.social a {
+  padding: 6px 14px;
+  font-size: 13px;
+  border: 1px solid #555;
+  border-radius: 999px;
+}
+
+.social a:hover {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.footer__copy {
+  padding-top: 18px;
+  margin-top: 28px;
+  font-size: 13px;
+  text-align: center;
+  color: #999;
+  border-top: 1px solid #333;
+}
+
+/* 13. HALAMAN PRODUK */
+.page-head {
+  padding: 34px 0 8px;
+}
+
+.page-head h1 {
+  font-size: clamp(28px, 5vw, 44px);
+}
+
+.breadcrumb,
+#crumb {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.breadcrumb a:hover,
+#crumb a:hover {
+  color: var(--red);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 22px;
+}
+
+.chips a {
+  padding: 8px 16px;
+  font-size: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.chips a:hover,
+.chips a.is-active {
+  color: #fff;
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.pager {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 30px;
+}
+
+.pager a {
+  display: grid;
+  place-items: center;
+  min-width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.pager a:hover,
+.pager a.is-active {
+  color: #fff;
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.empty {
+  padding: 30px 0;
+  color: var(--muted);
+}
+
+/* 14. HALAMAN DETAIL */
+.detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+  margin-top: 10px;
+}
+
+.detail__image {
+  overflow: hidden;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.detail__image img {
+  width: 100%;
+}
+
+.detail__info h1 {
+  margin: 6px 0;
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.detail__price {
+  margin-bottom: 12px;
+  font-weight: 700;
+  color: var(--red);
+}
+
+.specs {
+  padding: 14px 18px;
+  margin: 16px 0;
+  background: var(--soft);
+  border-radius: 12px;
+}
+
+.specs li {
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.specs li:last-child {
+  border: 0;
+}
+
+.note {
+  margin-top: 14px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* 15. RESPONSIF (layar kecil) */
+@media (max-width: 900px) {
+  .hero__inner,
+  .about,
+  .detail {
+    grid-template-columns: 1fr;
+  }
+
+  .features,
+  .cat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact,
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .track {
+    grid-auto-columns: calc((100% - 18px) / 2);
+  }
+
+  .header__bar {
+    flex-wrap: wrap;
+  }
+
+  .search {
+    flex-basis: 100%;
+    order: 3;
+    max-width: none;
+  }
+
+  .header__bar .btn {
+    display: none;
+  }
+}
